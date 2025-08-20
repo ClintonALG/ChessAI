@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2D97F4-3F9B-40E2-BAA3-A71CC8021039}|CHESS\\CHESS.pyproj|C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\AI_Mode.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7B2D97F4-3F9B-40E2-BAA3-A71CC8021039}|CHESS\\CHESS.pyproj|solutionrelative:CHESS\\AI_Mode.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2D97F4-3F9B-40E2-BAA3-A71CC8021039}|CHESS\\CHESS.pyproj|C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\Chess_Building.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7B2D97F4-3F9B-40E2-BAA3-A71CC8021039}|CHESS\\CHESS.pyproj|solutionrelative:CHESS\\Chess_Building.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B2D97F4-3F9B-40E2-BAA3-A71CC8021039}|CHESS\\CHESS.pyproj|C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\Chess_MAIN.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7B2D97F4-3F9B-40E2-BAA3-A71CC8021039}|CHESS\\CHESS.pyproj|solutionrelative:CHESS\\Chess_MAIN.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 137,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AI_Mode.py",
+              "DocumentMoniker": "C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\AI_Mode.py",
+              "RelativeDocumentMoniker": "CHESS\\AI_Mode.py",
+              "ToolTip": "C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\AI_Mode.py",
+              "RelativeToolTip": "CHESS\\AI_Mode.py",
+              "ViewState": "AgIAADsAAAAAAAAAAAAhwGoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2024-03-24T03:20:46.214Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Chess_Building.py",
+              "DocumentMoniker": "C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\Chess_Building.py",
+              "RelativeDocumentMoniker": "CHESS\\Chess_Building.py",
+              "ToolTip": "C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\Chess_Building.py",
+              "RelativeToolTip": "CHESS\\Chess_Building.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2024-03-24T03:20:46.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Chess_MAIN.py",
+              "DocumentMoniker": "C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\Chess_MAIN.py",
+              "RelativeDocumentMoniker": "CHESS\\Chess_MAIN.py",
+              "ToolTip": "C:\\Users\\clint\\source\\repos\\Chess_Game\\Chess_Game\\CHESS\\Chess_MAIN.py*",
+              "RelativeToolTip": "CHESS\\Chess_MAIN.py*",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAhwHMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2024-03-24T03:20:46.339Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
